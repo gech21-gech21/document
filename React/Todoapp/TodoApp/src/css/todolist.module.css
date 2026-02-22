@@ -1,0 +1,23 @@
+.listitem {
+  background-color: #ffffff;
+  width: 520px;
+  margin-top: 10px;
+  box-shadow: 0 4px 6px rgb(0, 0, 0, 0.4);
+  margin: 0 auto;
+  border-radius: 4px;
+  font-size: 25px;
+  margin-top: 15px;
+  font-weight: bold;
+  padding-left: 20px;
+  padding: 12px;
+}
+.container {
+  background-color: #f7ca18;
+  padding: 8px 8px;
+  border-radius: 5px;
+}
+
+.deletecontaner {
+  float: right;
+  padding-bottom: px;
+}

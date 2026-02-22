@@ -1,0 +1,79 @@
+.container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  box-shadow: rgba(0, 0, 0, 0.3) 0px 5px 15px;
+  height: 117px;
+  width: 90%;
+  margin: 150px auto;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.contact-icon {
+  width: 20px;
+  margin-right: 10px;
+}
+
+.address {
+  display: flex;
+  align-items: flex-start;
+}
+
+.address-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-info,
+.email-info {
+  display: flex;
+  align-items: center;
+}
+.formcontaner {
+  box-shadow: rgba(0, 0, 0, 0.3) 0px 5px 15px;
+  width: 95%;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 15px;
+}
+.formcontaner input {
+  width: 70%;
+  margin-top: 20px;
+  border-radius: 10px;
+  border: none;
+  box-shadow: rgba(0, 0, 0, 0.3) 0px 3px 5px;
+  padding: 10px;
+}
+input:focus {
+  border: none;
+}
+.formcontaner textarea {
+  width: 90%;
+  margin-top: 20px;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: rgba(0, 0, 0, 0.3) 0px 3px 5px;
+}
+.button {
+  width: 728px;
+  background-color: orange;
+  text-align: center;
+  font-size: 20px;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+.button:hover {
+  background-color: black;
+}
+.formcontaner h3 {
+  color: orange;
+  font-size: 40px;
+}
+.cupofcoffee img {
+  margin: 40px auto;
+  display: block;
+}

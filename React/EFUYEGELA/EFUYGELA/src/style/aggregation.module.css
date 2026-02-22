@@ -1,0 +1,136 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.container {
+  background-color: #f3f3f3;
+}
+.container h1 {
+  margin: 30px 0;
+}
+
+.shamacontaner {
+  background-color: #a0a0a0;
+  margin-top: 100px;
+  height: 437px;
+  text-align: center;
+  padding-top: 100px;
+  color: white;
+}
+.empaworing {
+  font-size: 40px;
+}
+.shama {
+  font-size: 100px;
+}
+.abutus {
+  margin: 0 20px;
+  text-align: center;
+}
+.abutus p {
+  font-size: 25px;
+}
+.basic {
+  height: 365px;
+  width: 350px;
+  box-shadow: rgba(0, 0, 0, 0.3) 1px 1px 1px 1px;
+  border-radius: 12px;
+  padding: 15px;
+  background-color: white;
+}
+.basic p {
+  font-size: 23px;
+}
+.basicContaner :hover {
+  background-color: #f3f3f3;
+}
+.basicContaner {
+  margin: 30px 40px;
+  display: flex;
+  justify-content: space-between;
+}
+.youth {
+  height: 350px;
+  width: 300px;
+  box-shadow: rgba(0, 0, 0, 0.3) 1px 1px 1px 1px;
+  border-radius: 12px;
+  padding: 15px;
+  background-color: white;
+}
+.youthcontainer {
+  margin: 30px 40px;
+  display: flex;
+  justify-content: space-between;
+}
+.youthcontainer :hover {
+  background-color: #f3f3f3;
+}
+.buttoninfo button {
+  width: 90%;
+  text-align: left;
+  padding: 25px;
+  box-shadow: rgba(0, 0, 0, 0.3) 0px 1px 1px 1px;
+  margin-top: 30px;
+  background-color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 30px;
+}
+.buttoninfo button:hover {
+  background-color: #f3f3f3;
+}
+.postcontainer {
+  height: 210px;
+  width: 300px;
+  box-shadow: rgba(0, 0, 0, 0.3) 1px 1px 1px 1px;
+  border-radius: 12px;
+  padding: 15px;
+  background-color: white;
+}
+
+.post {
+  margin: 30px 40px;
+  display: flex;
+  justify-content: space-between;
+}
+.postcontainer:hover {
+  background-color: #f3f3f3;
+}
+.goal {
+  text-align: left;
+}
+.goal hr {
+  margin: 40px 0;
+}
+.learningcontainer {
+  margin: 30px 0;
+  background-color: white;
+}
+.telegram {
+  width: 200px;
+  padding: 10px;
+  border: none;
+  margin-left: 20px;
+  border-radius: 6px;
+  margin: 40px;
+}
+.telegram:hover {
+  background-color: #f3f3f3;
+  color: blue;
+  border: none;
+}
+.learning {
+  background-color: blue;
+  width: 300px;
+  padding: 10px;
+  border: none;
+  margin-left: 20px;
+  border-radius: 6px;
+  margin: 40px;
+  color: white;
+}
+.learning:hover {
+  background-color: rgba(0, 0, 255, 0.605);
+
+  border: none;
+}

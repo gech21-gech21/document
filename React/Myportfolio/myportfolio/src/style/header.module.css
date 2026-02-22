@@ -1,0 +1,26 @@
+* {
+  margin-top: 0px;
+  padding: 0;
+}
+
+.contaner {
+  background-color: antiquewhite;
+  padding: 30px;
+  font-size: 30px;
+  justify-items: right;
+  position: fixed;
+  width: 100%;
+  margin-top: 0;
+}
+
+.contaner ul {
+  display: flex;
+  list-style-type: none;
+}
+
+.contaner ul li {
+  margin-right: 20px;
+}
+.body {
+  margin-top: 0;
+}

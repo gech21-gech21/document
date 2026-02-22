@@ -1,0 +1,32 @@
+.contactContaner {
+  background-color: whitesmoke;
+  width: 80%;
+  margin: 150px auto;
+  border-radius: 10px;
+  padding: 10px 20px;
+  box-shadow: rgba(0, 0, 0, 0.3) 0 4px 6px;
+}
+.contactus {
+  text-align: center;
+  margin: 0 auto;
+  font-size: 40px;
+}
+.form {
+  margin: 10px auto;
+  width: 90%;
+}
+.form input {
+  width: 70%;
+  border-radius: 8px;
+  padding: 10px;
+  outline: none;
+  border: none;
+  box-shadow: rgba(0, 0, 0, 0.3) 0 4px 6px;
+}
+.form textarea {
+  width: 90%;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: rgba(0, 0, 0, 0.3) 0 4px 6px;
+  outline: none;
+}

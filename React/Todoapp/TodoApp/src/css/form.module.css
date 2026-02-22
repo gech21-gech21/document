@@ -1,0 +1,36 @@
+.form {
+  background-color: white;
+  width: 500px;
+  margin: 0 auto;
+  margin-top: 50px;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  align-items: center;
+  justify-content: center;
+}
+.inputmodule {
+  display: block;
+  width: 100%;
+  border: none;
+  color: black;
+  font-size: 20px;
+}
+
+.inputmodule:focus {
+  outline: none;
+}
+.modulebutton {
+  width: 50px;
+  border-radius: 5px;
+  background-color: #f7ca18;
+  border: none;
+  color: #ffffff;
+  padding: 12px;
+  display: inline;
+  cursor: pointer;
+  font-size: 16px;
+}
+.contaner {
+  display: flex;
+}

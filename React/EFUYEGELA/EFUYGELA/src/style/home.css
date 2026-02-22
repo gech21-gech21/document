@@ -1,0 +1,118 @@
+.homecontainer {
+  margin-top: 101px;
+}
+.efuygelahome {
+  color: orange;
+  font-size: 20px;
+}
+.efuygelahome h1 {
+  font-size: 60px;
+  align-items: center;
+
+  display: flex;
+  justify-content: space-between;
+
+  padding: 10px 0px;
+
+  z-index: 1000;
+}
+.homesub {
+  display: flex;
+  align-items: center;
+  background-color: #f3f3f3;
+  width: 100%;
+}
+.efuyeglatext {
+  width: 500px;
+  margin-left: 200px;
+}
+
+.imagesection img {
+  margin-left: 30px;
+  width: 230px;
+}
+.efuygelahome p {
+  font-size: 25px;
+}
+.gela {
+  font-size: 25px;
+  margin: 19px 10px;
+}
+.meeting {
+  width: 400px;
+  background-color: orange;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  color: white;
+  margin: 19px 0;
+}
+
+.meeting:hover {
+  background-color: rgb(16, 15, 15);
+}
+.ourcliant {
+  text-align: center;
+  font-size: 20px;
+}
+.ourcliant h1 {
+  font-size: 36px;
+}
+.cliantimg {
+  display: flex;
+  margin: 30px;
+}
+.cliantimg img {
+  width: 200px;
+  margin-left: 20px;
+}
+.icc {
+  width: 400px !important;
+}
+.germm {
+  display: flex;
+  margin: 60px auto;
+  align-items: center;
+  justify-content: center;
+}
+
+.germm img {
+  width: 207px;
+  height: 200px;
+}
+.offer {
+  display: flex;
+  margin: 100px;
+  justify-content: center;
+}
+.outsource {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+
+.ecosystem {
+  width: 170px;
+  height: 150px;
+  text-align: center;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: rgba(0, 0, 0, 0.2) 1px 1px 1px 1px;
+  margin: 10px;
+  margin-left: 20px;
+}
+.whatoffer {
+  padding-top: 100px;
+ 
+}
+.whatoffer h1{
+  font-size: 80px;
+}
+.ecosystemmanagment{
+  text-align: center;
+  font-size: 30px;
+  margin: 30px;
+}
+.ecosystemmanagment p{
+  color: rgb(165, 163, 163);
+}

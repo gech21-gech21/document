@@ -1,0 +1,47 @@
+.footercontainar {
+  background-color: rgba(0, 0, 0, 0.813);
+  color: white;
+  padding: 10px;
+  width: 100%;
+}
+.footercontainar img {
+  color: white;
+}
+.footercontainar {
+  display: flex;
+  justify-content: space-between;
+}
+.imageicon {
+  width: 30px;
+  justify-content: space-between;
+}
+
+ul {
+  list-style-type: none;
+}
+li:hover {
+  text-decoration: underline;
+}
+.leftside {
+  margin-right: 15%;
+}
+li {
+  margin-top: 5px;
+}
+.nextcontainer {
+  margin-left: 5%;
+}
+.nextcontainer h1 {
+  color: orange;
+  font-size: 30px;
+}
+.emailinput {
+  width: 400px;
+  border-radius: 9px;
+  padding: 10px;
+  background-color: rgb(188, 208, 209);
+  border: none;
+}
+.emailinput:hover {
+  border: none;
+}

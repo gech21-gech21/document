@@ -1,0 +1,99 @@
+.comminitycontainer {
+  margin-top: 101px;
+  margin: 0 40px 20px 40px;
+}
+.imaghaigher {
+  width: 190px;
+  height: 190px;
+}
+.imagsmall {
+  height: 73px;
+  width: 73px;
+}
+.containersub {
+  display: flex;
+  margin-top: 150px;
+
+  justify-content: space-between;
+}
+.discover {
+  width: 490px;
+}
+.imagecontainer {
+  display: flex;
+  width: 400px;
+  gap: 20px;
+}
+.smallimagecontainer img {
+  display: block;
+}
+.smallimage {
+  background-color: #f3f3f3;
+  width: 100px;
+  height: 100px;
+  padding: 14px 14px;
+}
+.largimage {
+  background-color: #f3f3f3;
+  width: 220px;
+  height: 220px;
+  padding: 15px 15px;
+}
+.last {
+  margin-top: 20px;
+}
+.discover P {
+  font-size: 20px;
+}
+.discover h1 {
+  font-size: 70px;
+}
+.links {
+  border-radius: 5px;
+  padding: 15px;
+  border: solid orange 2px;
+  color: orange;
+
+  text-decoration: none;
+  box-shadow: rgba(0, 0, 0, 0.3) 0 1px 1px;
+}
+.supper {
+  margin-top: 40px;
+  font-size: 40px;
+}
+.supper sup {
+  color: orange;
+  font-weight: bold;
+}
+.comingcontainer {
+  display: flex;
+  margin-top: 50px;
+  justify-content: space-between;
+}
+.comingimage {
+  width: 420px;
+}
+.line {
+  width: 120px;
+  height: 2px;
+  background-color: orange;
+  margin-left: 30px;
+  margin-right: 70px;
+}
+.event {
+  display: flex;
+  margin-top: 10px;
+}
+.join {
+  margin-left: 30px;
+  margin-right: 40px;
+  width: 300px;
+  font-size: 25px;
+}
+.fricanimage {
+  display: flex;
+}
+.happining {
+  text-align: center;
+  font-size: 56px;
+}
